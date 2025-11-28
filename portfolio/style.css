@@ -1,0 +1,123 @@
+/* ---------------- Root Theme Colors ---------------- */
+:root {
+  --accent: #7b3df0;
+  --accent-light: #9f6bff;
+  --text: #222;
+  --muted: #666;
+  --card: #ffffff;
+  --bg: #f8f8ff;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+  line-height: 1.7;
+}
+
+/* ---------------- Navbar ---------------- */
+header {
+  background: #fff;
+  box-shadow: 0 0 0 transparent;
+  transition: .3s ease;
+}
+#mainNav.scrolled {
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+}
+#mainNav .nav-link {
+  padding: 8px 14px;
+  font-weight: 500;
+  transition: .2s;
+}
+#mainNav .nav-link:hover {
+  color: var(--accent);
+}
+
+/* ---------------- Hero ---------------- */
+.hero {
+  padding: 100px 0;
+}
+.btn-accent {
+  background: var(--accent) !important;
+  color: #fff !important;
+  border-radius: 8px;
+  transition:.3s;
+}
+.btn-accent:hover {
+  background: var(--accent-light) !important;
+}
+.profile-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* ---------------- Section Spacing ---------------- */
+section {
+  padding: 80px 0;
+}
+section h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.text-muted {color: var(--muted)}
+
+/* ---------------- Skill Bars ---------------- */
+.progress {background:#e6e6ff;border-radius:20px;}
+.progress-bar {border-radius:20px !important;}
+
+/* ---------------- Project Cards ---------------- */
+.project-card {
+  transition: .35s;
+  border: 1px solid transparent;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px rgba(0,0,0,.08);
+}
+.project-img {
+  width:100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ---------------- Contact Section ---------------- */
+#contact .form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+#contact .form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(123,61,240,.25);
+}
+
+/* ---------------- Back to Top ---------------- */
+#backToTop {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  display:none;
+  border-radius: 50%;
+  height:42px;
+  width:42px;
+  z-index:2000;
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  padding: 25px 0;
+  background:#fff;
+  margin-top:40px;
+}
+
+/* ======================================================================= */
+/* RESPONSIVE TWEAKS */
+/* ======================================================================= */
+
+@media(max-width:992px){
+  .hero {text-align:center;}
+  .hero .btn {width:100%;max-width:200px;}
+  #skills .progress {height:10px;}
+}
